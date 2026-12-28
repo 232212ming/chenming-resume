@@ -398,7 +398,7 @@
             (email ? '<a class="btn btn-primary" href="mailto:' + esc(email) + '">' + icon('mail') + esc(contact.emailButton || '写信给我') + '</a>' : '') +
             (email ? '<button class="btn btn-ghost" id="copy-email" type="button" data-email="' + esc(email) + '">' + icon('copy') + esc(contact.copyButton || '复制邮箱') + '</button>' : '') +
           '</div>' +
-          (email ? '<p class="contact-note">' + esc(email) + (contact.note ? ' · ' + esc(contact.note) : '') + '</p>' : '') +
+          (email ? '<p class="contact-note">' + esc(email) + (profile.phone ? ' · 电话 ' + esc(profile.phone) : '') + (contact.note ? ' · ' + esc(contact.note) : '') + '</p>' : '') +
         '</div>' +
         '<aside class="contact-side">' +
           '<p class="contact-side-title">ELSEWHERE / 在这些地方</p>' +
