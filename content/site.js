@@ -3,7 +3,7 @@
    手动编辑也可以，保存后刷新网页即可。文章正文在 content/posts/ 里。
    ========================================================================= */
 
-window.SITE = {
+window.SITE_FALLBACK = {
   "meta": {
     "title": "陈明 · 飞机电子设备维修 · 2027 届",
     "description": "陈明的个人简历网站。重庆航天职业技术学院飞机电子设备维修专业 2027 届，求职设备技术员、装配技术员、质量检验员、维修技术员及文职岗位。",
@@ -31,7 +31,7 @@ window.SITE = {
     "tagline": "动手实践，规范操作，\n把每一道工序做到位。",
     "intro": "重庆航天职业技术学院 2027 届。求职方向：设备 / 装配 / 质量检验 / 维修技术员，也考虑文员、数据录入与仓库文员岗位。",
     "location": "重庆 · 在读",
-    "availability": "2026 年 11 月起可到岗",
+    "availability": "可随时到岗",
     "email": "3027024265@qq.com",
     "phone": "13060108875",
     "avatar": "assets/img/avatar-chen.svg",
@@ -200,7 +200,7 @@ window.SITE = {
           "制图识图"
         ],
         "docx": "assets/files/chen-ming-resume-clerical.docx",
-        "pdf": "assets/files/chen-ming-resume-clerical.pdf"
+        "pdf": ""
       }
     ]
   },
@@ -224,8 +224,8 @@ window.SITE = {
       },
       {
         "period": "2025 — 2026",
-        "title": "丙等奖学金",
-        "description": "荣获 2025-2026 学年丙等奖学金。",
+        "title": "国家励志奖学金、丙等奖学金",
+        "description": "荣获 2025-2026 学年国家励志奖学金、丙等奖学金。",
         "current": false
       },
       {
@@ -241,7 +241,7 @@ window.SITE = {
     "en": "CONTACT",
     "title": "期待一个踏实做事的机会。",
     "text": "如果你在找设备、装配、质量检验、维修技术员，或者文员、数据录入、仓库文员，欢迎联系我。",
-    "note": "2026 年 11 月起可到岗，每周 5 天，具体可协商。",
+    "note": "可随时到岗，每周 5 天，具体可协商。",
     "emailButton": "发邮件",
     "copyButton": "复制邮箱"
   },
