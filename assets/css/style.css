@@ -1467,3 +1467,7 @@ html.has-reveal [data-reveal].is-in { opacity: 1; transform: none; }
   .reader-scroll { overflow: visible; }
   body { background: #fff; color: #000; }
 }
+/* 菜单关闭按钮层级修复：页头与菜单按钮始终位于移动菜单面板之上 */
+.site-header { z-index: 300 !important; }
+.mobile-nav { z-index: 200 !important; }
+.menu-btn, .nav-toggle, .menu-close { position: relative; z-index: 310 !important; }
