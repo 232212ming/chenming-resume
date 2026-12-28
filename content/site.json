@@ -1,35 +1,27 @@
 {
-  "site": { "title": "陈明 · 飞机电子设备维修 · 2027 届", "description": "陈明，成都航空职业技术大学飞机电子设备维修专业 2027 届。专注飞机电子设备维修、航电系统检测与故障排查，具备电子技术、嵌入式与软件开发实践经验。", "url": "https://232212ming.github.io/chenming-resume/", "lang": "zh-CN", "themeColor": "#0b3d5c", "ogImage": "assets/img/og-cover.png", "footerNote": "内容来自公开简历资料，未包含身份证号等敏感信息。" },
-  "profile": {
-    "name": "陈明", "nameEn": "Chen Ming", "headline": "飞机电子设备维修 · 2027 届", "role": "飞机电子设备维修 / 航电维护方向", "avatar": "assets/img/avatar.jpg", "avatarAlt": "陈明头像", "location": "四川 · 成都", "email": "3027024265@qq.com", "phone": "15198265109",
-    "summary": "成都航空职业技术大学飞机电子设备维修专业 2027 届，专业排名前 5%，平均绩点 4.31/5.0。系统学习飞机电子系统、电子技术与维修实训，取得电工证（低压）、电子设备装接工、钳工证。具备电路调试、仪器测量、故障定位与维修记录能力，同时有嵌入式与软件开发项目经验。可随时到岗参与实习与正式工作。",
-    "highlights": [ { "label": "专业排名", "value": "前 5%" }, { "label": "平均绩点", "value": "4.31 / 5.0" }, { "label": "毕业年份", "value": "2027 届" }, { "label": "意向方向", "value": "航电维修" } ],
-    "downloads": [
-      { "label": "技术岗简历", "format": "PDF", "file": "assets/files/chen-ming-resume-technical.pdf", "note": "适合机务 / 航电维护岗位" },
-      { "label": "技术岗简历", "format": "DOCX", "file": "assets/files/chen-ming-resume-technical.docx", "note": "可编辑版本" },
-      { "label": "文职岗简历", "format": "DOCX", "file": "assets/files/chen-ming-resume-clerical.docx", "note": "适合文职 / 行政岗位" }
-    ]
-  },
-  "socials": [ { "label": "邮箱", "icon": "mail", "href": "mailto:3027024265@qq.com" }, { "label": "电话", "icon": "phone", "href": "tel:15198265109" }, { "label": "GitHub", "icon": "github", "href": "https://github.com/232212ming" } ],
-  "nav": [ { "label": "关于", "href": "#about" }, { "label": "教育", "href": "#education" }, { "label": "技能", "href": "#skills" }, { "label": "经历", "href": "#experience" }, { "label": "项目", "href": "#projects" }, { "label": "荣誉", "href": "#honors" }, { "label": "文章", "href": "#writing" }, { "label": "联系", "href": "#contact" } ],
-  "about": { "title": "关于我", "body": "我来自**成都航空职业技术大学飞机电子设备维修专业**，系统学习飞机电气与电子系统、数字电路、模拟电路、单片机与传感器等课程，并在校内实训中完成电子设备装接、电路调试与故障排查。\n\n我注重维修工作的**规范性与可追溯性**：按手册和工艺要求操作，使用万用表、示波器等仪器定位问题，并完整记录检测过程与结果。同时，我有嵌入式与软件开发实践，能够理解航电设备软硬件协同工作的原理，学习新设备、新系统上手较快。\n\n求职方向为**飞机电子设备维修、航电维护与相关技术岗位**，也接受与专业相关的文职与技术支持岗位。" },
-  "education": [ { "school": "成都航空职业技术大学", "major": "飞机电子设备维修", "degree": "专科（2027 届）", "period": "2024 — 2027", "location": "四川成都", "details": [ "专业排名前 5%，平均绩点 4.31 / 5.0", "主修：飞机电气系统、飞机电子系统、数字电路、模拟电路、单片机原理与应用、传感器与检测技术、航空维修基础", "实训：电子设备装接、电路焊接与调试、仪器仪表使用、故障检测与维修记录" ] } ],
-  "skills": [
-    { "group": "航电与维修", "items": ["飞机电子系统基础", "电气线路识图", "电子设备装接", "电路调试", "故障定位与排查", "维修记录与工卡意识"] },
-    { "group": "电子与仪器", "items": ["模拟 / 数字电路", "万用表", "示波器", "信号发生器", "焊接与返修", "传感器与检测"] },
-    { "group": "嵌入式与软件", "items": ["单片机（51 / STM32 基础）", "C 语言", "Python 基础", "HTML / CSS / JavaScript", "Git 基础"] },
-    { "group": "证书", "items": ["电工证（低压）", "电子设备装接工", "钳工证", "计算机等级考试相关证书"] }
-  ],
-  "experience": [
-    { "org": "校内电子维修实训", "role": "实训学员", "period": "2024 — 至今", "location": "成都航空职业技术大学", "points": [ "完成电子设备装接、焊接、通电调试与功能验证，熟悉装配工艺与质量检查要点", "使用万用表、示波器对模拟 / 数字电路进行测量，结合原理图定位短路、虚焊、元器件损坏等常见故障", "按要求填写实训与检测记录，养成先断电、后操作与复查确认的安全习惯" ] },
-    { "org": "嵌入式与软件开发实践", "role": "项目成员", "period": "2024 — 至今", "location": "校内 / 个人项目", "points": [ "基于单片机完成数据采集、显示与控制类小项目，理解传感器信号调理与程序调试流程", "使用 HTML / CSS / JavaScript 制作个人简历网站，内容与样式分离，便于维护更新", "通过 Git 管理代码版本，记录问题定位与修改过程" ] }
-  ],
-  "projects": [
-    { "name": "个人简历网站", "tagline": "零构建静态站，内容与样式分离", "period": "2026", "stack": ["HTML", "CSS", "JavaScript", "GitHub Pages"], "description": "响应式个人简历站：深色 / 浅色主题、移动端导航、打印样式与 SEO 元信息；全部文案集中在 content/site.json，页面启动时动态读取渲染，修改内容无需改代码。", "links": [ { "label": "在线访问", "href": "https://232212ming.github.io/chenming-resume/" }, { "label": "GitHub 仓库", "href": "https://github.com/232212ming/chenming-resume" } ] },
-    { "name": "单片机数据采集与显示系统", "tagline": "传感器采集 · 信号调理 · 液晶显示", "period": "2025", "stack": ["单片机", "C 语言", "传感器"], "description": "完成传感器数据采集、滤波处理与实时显示，调试中定位并解决接线干扰与显示刷新问题，熟悉软硬件联调流程。", "links": [] },
-    { "name": "电子电路调试与故障排查实训", "tagline": "识图 · 测量 · 定位 · 修复", "period": "2024 — 2025", "stack": ["万用表", "示波器", "焊接"], "description": "依据原理图对故障电路分级测量，缩小故障范围至具体元器件并完成更换与复测，形成完整的排查记录。", "links": [] }
-  ],
-  "honors": [ { "year": "", "name": "国家励志奖学金", "issuer": "" }, { "year": "2025", "name": "校级奖学金", "issuer": "成都航空职业技术大学" }, { "year": "2025", "name": "优秀学生干部 / 三好学生（以证书为准）", "issuer": "成都航空职业技术大学" }, { "year": "2024", "name": "专业成绩名列前茅（前 5%）", "issuer": "飞机电子设备维修专业" } ],
-  "writing": { "title": "文章", "intro": "记录学习与维修实践中的问题定位过程。新增文章：在 content/posts/ 下添加 Markdown 文件，并在下方 items 中登记。", "items": [] },
-  "contact": { "title": "联系我", "body": "欢迎就**飞机电子设备维修 / 航电维护**实习与就业机会与我联系。可随时到岗。", "availability": "可随时到岗 · 实习 / 就业均可" }
+  "meta": { "siteName": "陈明 · 个人主页", "title": "陈明 · 飞机电子设备维修 · 2027 届", "description": "陈明，重庆航天职业技术学院飞机电子设备维修专业 2027 届，专注机载电子设备测试、故障定位、电路板级检测与智能硬件开发。", "footer": "© 2026 陈明 · 飞机电子设备维修" },
+  "profile": { "name": "陈明", "initial": "陈", "title": "飞机电子设备维修专业 · 2027 届", "location": "重庆", "availability": "可随时到岗", "email": "3027024265@qq.com", "phone": "13060108875", "tagline": "在电路与代码之间，把故障定位到每一个器件。", "intro": "重庆航天职业技术学院飞机电子设备维修专业 2027 届在读，专业前 2%、绩点 4.28。专注机载电子设备测试、故障定位与电路板级检测，同时具备嵌入式与 Web 开发能力，熟悉 Python 自动化测试、STM32 / ESP32 智能硬件与 AI 辅助开发。" },
+  "stats": [ { "value": "前 2%", "label": "专业排名" }, { "value": "4.28", "label": "平均绩点" }, { "value": "3 项", "label": "软件著作权" }, { "value": "4 项", "label": "国家级奖项" } ],
+  "resume": { "title": "简历下载", "note": "机务版与文职版两份简历，PDF 可在线预览，Word 可下载编辑。", "files": [ { "id": "technical", "label": "机务 / 技术版", "pdf": "assets/files/chen-ming-resume-technical.pdf", "docx": "assets/files/chen-ming-resume-technical.docx" }, { "id": "clerical", "label": "文职 / 行政版", "pdf": "", "docx": "assets/files/chen-ming-resume-clerical.docx" } ] },
+  "about": { "title": "关于我", "paragraphs": [ "我是重庆航天职业技术学院飞机电子设备维修专业 2027 届学生，专业排名前 2%，绩点 4.28。主修航空电子设备维修、飞机电气系统与机载设备测试，熟悉航空维修规范、设备校验与故障排除流程。", "除了维修本职，我还长期做嵌入式与 Web 开发：用 Python 写自动化测试脚本，做过 STM32 / ESP32 智能硬件项目，并把 AI 辅助开发带进日常工作流，独立完成从硬件调试到前后端交付的完整闭环。", "我希望把机务维修的严谨和软件开发的效率结合起来，在航空维修、设备测试或智能硬件方向找到一个能持续深耕的位置。" ], "facts": [ { "label": "学校", "value": "重庆航天职业技术学院" }, { "label": "专业", "value": "飞机电子设备维修 · 2027 届" }, { "label": "方向", "value": "机载电子维修 / 设备测试 / 嵌入式" }, { "label": "到岗", "value": "可随时到岗 · 每周 5 天" } ] },
+  "skills": { "title": "技能矩阵", "groups": [
+    { "name": "航空维修与测试", "level": 92, "items": ["机载电子设备测试与校验", "故障定位与电路板级检测", "航空维修规范与工卡流程", "示波器 / 信号源 / 万用表", "焊接与线缆制作"] },
+    { "name": "嵌入式与硬件", "level": 88, "items": ["STM32 / ESP32 / Arduino", "传感器与执行器驱动", "PCB 设计基础（立创 EDA）", "串口 / I2C / SPI / CAN 基础", "硬件调试与联调"] },
+    { "name": "软件与自动化", "level": 90, "items": ["Python 自动化测试与数据处理", "HTML / CSS / JavaScript", "Vue 基础与前端工程化", "Git 与 GitHub 协作", "AI 辅助开发工作流"] },
+    { "name": "办公与文档", "level": 85, "items": ["Word / Excel / PowerPoint", "技术文档与测试报告编写", "数据整理与可视化", "流程图与思维导图"] }
+  ] },
+  "timeline": { "title": "教育与荣誉", "items": [
+    { "period": "2024.09 — 2027.06", "title": "重庆航天职业技术学院 · 飞机电子设备维修", "description": "专业排名前 2%，绩点 4.28。主修航空电子设备维修、飞机电气系统、机载设备测试与电子测量技术。", "current": true },
+    { "period": "2025", "title": "国家级奖项 × 4", "description": "在电子设计与智能硬件相关赛事中多次获得国家级奖项，具备完整的项目立项、开发与答辩经验。", "current": false },
+    { "period": "2024 — 2025", "title": "软件著作权 × 3", "description": "作为主要完成人登记 3 项软件著作权，覆盖自动化测试与智能硬件控制方向。", "current": false },
+    { "period": "2025", "title": "丙等奖学金", "description": "荣获校级丙等奖学金，学业成绩与综合素质表现突出。", "current": false },
+    { "period": "在校期间", "title": "国家励志奖学金", "description": "荣获国家励志奖学金。", "current": false }
+  ] },
+  "projects": { "title": "精选项目", "items": [
+    { "title": "机载电子设备自动化测试平台", "description": "基于 Python 的自动化测试脚本框架，自动采集仪器数据、判定测试结果并生成报告，把单台设备测试时间压缩一半以上。", "tags": ["Python", "自动化测试", "仪器控制"], "link": "", "image": "" },
+    { "title": "智能硬件环境监测系统", "description": "STM32 / ESP32 + 多传感器采集，数据上云并在 Web 端实时可视化，支持阈值告警与历史曲线回放。", "tags": ["STM32", "ESP32", "物联网"], "link": "", "image": "" },
+    { "title": "个人主页与内容系统", "description": "零构建静态站：内容集中在 content/site.json，页面动态读取渲染，带深浅主题、移动端导航与打印样式，部署在 GitHub Pages。", "tags": ["JavaScript", "GitHub Pages", "响应式"], "link": "https://github.com/232212ming/chenming-resume", "image": "" }
+  ] },
+  "writing": { "title": "文章", "emptyText": "文章正在整理中，敬请期待。", "items": [] },
+  "contact": { "title": "联系我", "note": "可随时到岗，每周 5 天，具体可协商。" }
 }
